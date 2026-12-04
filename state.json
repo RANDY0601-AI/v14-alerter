@@ -1,38 +1,42 @@
 {
  "markets": {
   "frxXAUUSD_900": {
-   "lastBar": 1796384700,
-   "updated": 1796385958,
+   "lastBar": 1796389200,
+   "updated": 1796390765,
    "open": null
   },
   "cryBTCUSD_900": {
-   "lastBar": 1796384700,
-   "updated": 1796385959,
+   "lastBar": 1796389200,
+   "updated": 1796390766,
    "open": null
   },
   "R_100_900": {
-   "lastBar": 1796384700,
-   "updated": 1796385960,
+   "lastBar": 1796389200,
+   "updated": 1796390767,
    "open": null
   },
   "R_75_900": {
-   "lastBar": 1796384700,
-   "updated": 1796385962,
+   "lastBar": 1796389200,
+   "updated": 1796390768,
    "open": null
   },
   "R_50_900": {
-   "lastBar": 1796384700,
-   "updated": 1796385963,
-   "open": null
+   "lastBar": 1796389200,
+   "updated": 1796390777,
+   "open": {
+    "side": "SELL",
+    "stop": 75.24556245249155,
+    "target": 74.29563754750845
+   }
   },
   "1HZ90V_900": {
-   "lastBar": 1796384700,
-   "updated": 1796385964,
+   "lastBar": 1796389200,
+   "updated": 1796390778,
    "open": null
   },
   "1HZ50V_900": {
-   "lastBar": 1796384700,
-   "updated": 1796385965,
+   "lastBar": 1796389200,
+   "updated": 1796390779,
    "open": {
     "side": "BUY",
     "stop": 226397.319699845,
@@ -44,7 +48,10 @@
   "pre|USD|Core PCE Price Index m/m|1795613400",
   "pre|USD|Prelim GDP q/q|1795613400",
   "post|USD|Core PCE Price Index m/m|1795613400",
-  "post|USD|Prelim GDP q/q|1795613400"
+  "post|USD|Prelim GDP q/q|1795613400",
+  "pre|USD|Average Hourly Earnings m/m|1796391000",
+  "pre|USD|Non-Farm Employment Change|1796391000",
+  "pre|USD|Unemployment Rate|1796391000"
  ],
  "spikes": {
   "frxXAUUSD": {
@@ -52,5 +59,5 @@
    "dir": -1
   }
  },
- "lastRun": 1796385965
+ "lastRun": 1796390798
 }
