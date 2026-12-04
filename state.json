@@ -1,28 +1,28 @@
 {
  "markets": {
   "frxXAUUSD_900": {
-   "lastBar": 1796389200,
-   "updated": 1796390765,
+   "lastBar": 1796395500,
+   "updated": 1796396993,
    "open": null
   },
   "cryBTCUSD_900": {
-   "lastBar": 1796389200,
-   "updated": 1796390766,
+   "lastBar": 1796395500,
+   "updated": 1796396994,
    "open": null
   },
   "R_100_900": {
-   "lastBar": 1796389200,
-   "updated": 1796390767,
+   "lastBar": 1796395500,
+   "updated": 1796396995,
    "open": null
   },
   "R_75_900": {
-   "lastBar": 1796389200,
-   "updated": 1796390768,
+   "lastBar": 1796395500,
+   "updated": 1796397010,
    "open": null
   },
   "R_50_900": {
-   "lastBar": 1796389200,
-   "updated": 1796390777,
+   "lastBar": 1796395500,
+   "updated": 1796397012,
    "open": {
     "side": "SELL",
     "stop": 75.24556245249155,
@@ -30,13 +30,13 @@
    }
   },
   "1HZ90V_900": {
-   "lastBar": 1796389200,
-   "updated": 1796390778,
+   "lastBar": 1796395500,
+   "updated": 1796397013,
    "open": null
   },
   "1HZ50V_900": {
-   "lastBar": 1796389200,
-   "updated": 1796390779,
+   "lastBar": 1796395500,
+   "updated": 1796397014,
    "open": {
     "side": "BUY",
     "stop": 226397.319699845,
@@ -51,13 +51,16 @@
   "post|USD|Prelim GDP q/q|1795613400",
   "pre|USD|Average Hourly Earnings m/m|1796391000",
   "pre|USD|Non-Farm Employment Change|1796391000",
-  "pre|USD|Unemployment Rate|1796391000"
+  "pre|USD|Unemployment Rate|1796391000",
+  "post|USD|Average Hourly Earnings m/m|1796391000",
+  "post|USD|Non-Farm Employment Change|1796391000",
+  "post|USD|Unemployment Rate|1796391000"
  ],
  "spikes": {
   "frxXAUUSD": {
-   "t": 1795614300,
-   "dir": -1
+   "t": 1796391900,
+   "dir": 1
   }
  },
- "lastRun": 1796390798
+ "lastRun": 1796397034
 }
