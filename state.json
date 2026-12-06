@@ -2,37 +2,37 @@
  "markets": {
   "frxXAUUSD_900": {
    "lastBar": 1796417100,
-   "updated": 1796541102,
+   "updated": 1796547250,
    "open": null
   },
   "cryBTCUSD_900": {
-   "lastBar": 1796539500,
-   "updated": 1796541103,
+   "lastBar": 1796545800,
+   "updated": 1796547251,
    "open": null
   },
   "R_100_900": {
-   "lastBar": 1796539500,
-   "updated": 1796541119,
+   "lastBar": 1796545800,
+   "updated": 1796547252,
    "open": null
   },
   "R_75_900": {
-   "lastBar": 1796539500,
-   "updated": 1796541120,
+   "lastBar": 1796545800,
+   "updated": 1796547253,
    "open": null
   },
   "R_50_900": {
-   "lastBar": 1796539500,
-   "updated": 1796541121,
+   "lastBar": 1796545800,
+   "updated": 1796547254,
    "open": null
   },
   "1HZ90V_900": {
-   "lastBar": 1796539500,
-   "updated": 1796541122,
+   "lastBar": 1796545800,
+   "updated": 1796547269,
    "open": null
   },
   "1HZ50V_900": {
-   "lastBar": 1796539500,
-   "updated": 1796541123,
+   "lastBar": 1796545800,
+   "updated": 1796547270,
    "open": null
   }
  },
@@ -54,5 +54,5 @@
    "dir": 1
   }
  },
- "lastRun": 1796541123
+ "lastRun": 1796547270
 }
